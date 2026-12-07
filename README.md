@@ -36,6 +36,12 @@ A computer vision pipeline for detecting Polish license plates and recognizing t
 
 **Technologies:** Python, YOLO, PaddleOCR, OpenCV
 
+### [University Document Assistant](https://github.com/Martryna1007/asystent-uczelniany)
+
+A Polish-language Flask app that answers selected questions about university rules, dates and scholarships. Each answer includes a quote and a link to the relevant PDF page. Includes 20 test questions.
+
+**Technologies:** Python, Flask, PyMuPDF
+
 ## Scientific publication
 
 Author of the article:
